@@ -1,0 +1,11 @@
+.vscode/**
+.github/**
+.gitignore
+.gitattributes
+.editorconfig
+.prettierrc.toml
+jsconfig.json
+known_issues.md
+CHANGELOG.md
+INSTALL.md
+**/*.map

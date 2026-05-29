@@ -1,0 +1,40 @@
+{
+  "name": "edusites-theme",
+  "displayName": "EduSites",
+  "description": "Tema EduSites para o VS Code — variantes escura e clara baseadas na identidade visual da EduSites.",
+  "version": "1.0.0",
+  "publisher": "eduardolecdt",
+  "license": "MIT",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/eduardolecdt/edusites-theme.git"
+  },
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "light",
+    "purple",
+    "edusites"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "EduSites Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/edusites-dark-color-theme.json"
+      },
+      {
+        "label": "EduSites Light",
+        "uiTheme": "vs",
+        "path": "./themes/edusites-light-color-theme.json"
+      }
+    ]
+  }
+}
